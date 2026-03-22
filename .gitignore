@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+Dataset/
+SanskrittestImages/
+TelugutestImages/
+model/
+output.txt
